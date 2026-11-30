@@ -24,8 +24,8 @@
 | Project | What it is |
 |---|---|
 | [Vaani.ai](https://github.com/DhruvBaisla06/Vaani.ai) | AI assistant built with Dart |
-| [livepulse-tracker](https://github.com/DhruvBaisla06/livepulse-tracker) | (ek line likho) |
-| [Turtleskincare](https://github.com/DhruvBaisla06/Turtleskincare) | (ek line likho) |
+| [livepulse-tracker](https://github.com/DhruvBaisla06/livepulse-tracker) | (Monthly Expense Tracker) |
+| [Turtleskincare](https://github.com/DhruvBaisla06/Turtleskincare) | (Skincare Site) |
 
 ### 🌐 Connect
 [LinkedIn](https://www.linkedin.com/in/dhruv-baisla-991201343) · [Instagram](https://www.instagram.com/dhruvbaisla_)

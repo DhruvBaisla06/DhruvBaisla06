@@ -1,33 +1,37 @@
-<h1 align="center">Hi, I'm Dhruv 👋</h1>
-<p align="center">
-  Co-founder @ Kritivex Technology · AI + Web/App Developer<br/>
-  B.Tech CSE (AI), Lingaya's Vidyapeeth · Faridabad, India
-</p>
+# Hi, I'm Dhruv Baisla 👋
 
-### 🚀 What I do
-- 🏢 Co-founder of **Kritivex Technology**, an AI and web/app development studio
-- 🛍️ Co-founder of **DA Custom Prints**
-- 🛡️ President, **Prime Entropy** (cybersecurity club)
-- 💻 Vice President, **CodeForge** (app & web dev club)
-- 🎯 Goal: build a global AI product company
+**Full Stack Developer & AI Engineer** | B.Tech CSE (AI), Lingaya's Vidyapeeth University (2024-2028)
+Co-Founder, Product & AI at **Kritivex Technology** | Faridabad, India
 
-### 🛠️ Tech Stack
-![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+I build scalable web apps, edge APIs, cross-platform mobile apps and AI-powered products, with a focus on multi-agent AI systems.
 
-### 📌 Featured Projects
-| Project | What it is |
-|---|---|
-| [Vaani.ai](https://github.com/DhruvBaisla06/Vaani.ai) | AI assistant built with Dart |
-| [livepulse-tracker](https://github.com/DhruvBaisla06/livepulse-tracker) | (Monthly Expense Tracker) |
-| [Turtleskincare](https://github.com/DhruvBaisla06/Turtleskincare) | (Skincare Site) |
+## 🔬 Research
 
-### 🌐 Connect
-[LinkedIn](https://www.linkedin.com/in/dhruv-baisla-991201343) · [Instagram](https://www.instagram.com/dhruvbaisla_)
+**ADAPT-MAS:** An Adaptive Multi-Agent Framework for Collaborative Task Decomposition, Inline Verification, and Cost-Efficient Autonomous Workflow Execution. Submitted to ICRAI-DTSF 2026.
 
-<img src="https://github-readme-stats.vercel.app/api?username=DhruvBaisla06&show_icons=true&theme=tokyonight" />
+## 🚀 Featured Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| **Eduvex** *(ongoing)* | AI-powered education ERP: students, faculty, HR, finance, exams, attendance, AI Buddy/Grader | Flutter |
+| **Nyaya** *(ongoing)* | Legal-tech platform | Flutter, Cloudflare Workers, Hono, D1, R2 |
+| **Weblytech CRM** | CRM, leads, projects, HR, payroll and finance in one dashboard | React, Node.js, PostgreSQL |
+| **[Turtleskincare](https://github.com/DhruvBaisla06/Turtleskincare)** | D2C skincare e-commerce storefront | Next.js, TypeScript |
+| **[LivePulse](https://github.com/DhruvBaisla06/livepulse-tracker)** | Multi-user finance and expense tracker with budget alerts, charts, export | JavaScript |
+| **[Vaani AI](https://github.com/DhruvBaisla06/Vaani.ai)** | Conversational voice assistant (prototype, built in 2 days) | Flutter, Dart |
+
+## 🛠 Tech Stack
+
+**Languages:** JavaScript, TypeScript, Python, Dart, C
+**Frontend & Mobile:** React, Next.js, Tailwind CSS, Flutter
+**Backend & Edge:** Node.js, REST APIs, Cloudflare Workers, Hono
+**Data & Cloud:** PostgreSQL, Supabase, Cloudflare D1/R2, Vercel
+**AI:** Generative AI, Prompt Engineering, LLM APIs, Multi-Agent Systems
+
+## 👥 Leadership
+
+Vice President, **CodeForge** (App & Web Dev Club) · President, **Prime Entropy** (Cybersecurity Club)
+
+## 📫 Connect
+
+[LinkedIn](https://linkedin.com/in/dhruv-baisla-991201343) · [Portfolio](https://dhruvportfolio-ten.vercel.app/) · dhruvbaisla05@gmail.com
